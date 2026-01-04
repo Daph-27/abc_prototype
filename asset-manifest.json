@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/miabc-app/static/css/main.e6c13ad2.css",
+    "main.js": "/miabc-app/static/js/main.8cd5b89e.js",
+    "static/js/453.1987a2a7.chunk.js": "/miabc-app/static/js/453.1987a2a7.chunk.js",
+    "index.html": "/miabc-app/index.html",
+    "main.e6c13ad2.css.map": "/miabc-app/static/css/main.e6c13ad2.css.map",
+    "main.8cd5b89e.js.map": "/miabc-app/static/js/main.8cd5b89e.js.map",
+    "453.1987a2a7.chunk.js.map": "/miabc-app/static/js/453.1987a2a7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8cd5b89e.js"
+  ]
+}
